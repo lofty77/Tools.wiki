@@ -15,9 +15,4 @@ Normally a program has many source files. And you want to check them all. Cppche
 
 `cppcheck path`
 
-If "path" is a folder then cppcheck will recursively check all source files in this folder.  
-
-Checking path/file1.cpp...  
-1/2 files checked 50% done  
-Checking path/file2.cpp...  
-2/2 files checked 100% done  
+If "path" is a folder then cppcheck will recursively check all source files in this folder. 
