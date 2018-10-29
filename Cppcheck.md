@@ -1,4 +1,3 @@
-Cppcheck
 
 > Cppcheck is an analysis tool for C/C++ code. Unlike C/C++ compilers and many other analysis tools, it
 > doesn't detect syntax errors. Instead, Cppcheck detects the types of bugs that the compilers normally fail
