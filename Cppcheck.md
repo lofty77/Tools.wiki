@@ -16,3 +16,10 @@ Normally a program has many source files. And you want to check them all. Cppche
 `cppcheck path`
 
 If "path" is a folder then cppcheck will recursively check all source files in this folder. 
+
+## Excluding a file or folder from checking
+The second option is to use -i, with it you specify files or paths to ignore. With this command no files in
+src/c are checked:  
+
+`cppcheck -i src/c src`
+
