@@ -16,15 +16,52 @@ Memcheck是默认的工具,开启`--leak-check`选项会启动内存泄露检查
 你的程序会比正常运行慢很多(大概20到30倍),并且会使用更多的内存.Memcheck会记录检测到的内存错误和内存泄露信息.
 
 ## 解释Memcheck的输出信息
-这是我们的用于示例的C程序代码,其文件名为`a.c`,这段代码中有一个内存错误和内存泄露问题.  
-`#include <stdio.h>  `  
-`void f(){  `  
-    `int * x = malloc(10 * sizeof(int));  `  
-    `x[10] = 0;  //problem 1: heap block overrun  `  
-                `//problem 2: memory leak -- x not freed  `  
-`}  `  
-`int main(){  `  
-    `f();  `  
-    `return 0;  `  
-`}  `  
+这是我们的用于示例的C程序代码,其文件名为`a.c`,这段代码中有一个内存错误和内存泄露问题.    
+
+    #include <stdio.h>
+    void f()
+    {
+        int * x = malloc(10 * sizeof(int));
+        x[10] = 0;  //problem 1: heap block overrun
+                    //problem 2: memory leak -- x not freed
+    }
+    int main(){
+    f();
+    return 0;
+    }
+下面是使用上述C代码生成程序的命令
+`gcc -g a.c`  
+使用下述命令检查程序中的内存错误:  
+`valgrind --leak-check=yes ./a.out`  
+大多数的错误信息和下面的一致,下面展示了内存越界的错误:  
+> liang.liang@ubuntu:~/code/Algorithms$ valgrind --leak-check=yes ./a.out   
+> ==32196== Memcheck, a memory error detector  
+> ==32196== Copyright (C) 2002-2015, and GNU GPL'd, by Julian Seward et al.  
+> ==32196== Using Valgrind-3.11.0 and LibVEX; rerun with -h for copyright info  
+> ==32196== Command: ./a.out  
+> ==32196==   
+> ==32196== Invalid write of size 4  
+> ==32196==    at 0x400544: f (a.c:5)  
+> ==32196==    by 0x40055A: main (a.c:9)  
+> ==32196==  Address 0x5204068 is 0 bytes after a block of size 40 alloc'd  
+> ==32196==    at 0x4C2DB8F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)  
+> ==32196==    **by 0x400537: f (a.c:4)**  
+> ==32196==    **by 0x40055A: main (a.c:9)**  
+> ==32196==   
+> ==32196==   
+> ==32196== **HEAP SUMMARY**:  
+> ==32196==     in use at exit: 40 bytes in 1 blocks  
+> ==32196==   total heap usage: 1 allocs, 0 frees, 40 bytes allocated  
+> ==32196==   
+> ==32196== 40 bytes in 1 blocks are definitely lost in loss record 1 of 1  
+> ==32196==    at 0x4C2DB8F: malloc (in /usr/lib/valgrind/vgpreload_memcheck-amd64-linux.so)  
+> ==32196==   by 0x400537: f (a.c:4)
+> ==32196==   by 0x40055A: main (a.c:9)
+> ==32196==   
+> ==32196== **LEAK SUMMARY**:  
+> ==32196==    definitely lost: 40 bytes in 1 blocks  
+> ==32196==    indirectly lost: 0 bytes in 0 blocks  
+> ==32196==      possibly lost: 0 bytes in 0 blocks  
+> ==32196==    still reachable: 0 bytes in 0 blocks  
+> ==32196==         suppressed: 0 bytes in 0 blocks  
 
