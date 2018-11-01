@@ -6,7 +6,7 @@
 
 ## Usage
 ###  astyle file1
-`    astyle tree.c`
+`    astyle tree.c`  
 
 
 
