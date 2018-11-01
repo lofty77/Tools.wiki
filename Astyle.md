@@ -1,21 +1,11 @@
 >  Artistic Style is a source code indenter, formatter, and beautifier for the C, C++, C++/CLI, Objective‑C, C# and Java programming languages.
 
 ## Usage
-            astyle [OPTIONS] File1 File2 File3 [...]
+`astyle [OPTIONS] File1 File2 File3 [...]`  
 
-            astyle [OPTIONS] < Original > Beautified
+`astyle [OPTIONS] < Original > Beautified`  
+<  和 > 是重定向符号，这种方法一次只能处理一个文件，不支持通配符，也不生成备份文件     
 
-    When indenting a specific file, the resulting indented file RETAINS
-    the original file-name. The original pre-indented file is renamed,
-    with a suffix of '.orig' added to the original filename.
-
-    Wildcards (* and ?) may be used in the filename.
-    A 'recursive' option can process directories recursively.
-
-    By default, astyle is set up to indent with four spaces per indent,
-    a maximal indentation of 40 spaces inside continuous statements,
-    a minimum indentation of eight spaces inside conditional statements,
-    and NO formatting options.
 
 
 ## Option
