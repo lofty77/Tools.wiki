@@ -57,7 +57,7 @@ CMakeLists.txt 的语法比较简单，由命令、注释和空格组成，其�
     add_executable(Demo ${DIR_SRCS})
 这样，CMake 会将当前目录所有源文件的文件名赋值给变量 `DIR_SRCS`，再指示变量 `DIR_SRCS`中的源文件需要编译成一个名称为 Demo 的可执行文件。
 
-## 多个目录，多个源文件
+## 多个目录，多个源文件(编译成静态库)
 本小节对应的源代码所在目录 [Demo3](https://github.com/lofty77/Tools/tree/master/cmake/Demo3)  
 现在进一步将 MathFunctions.h 和 MathFunctions.cc 文件移动到 math 目录下。
 
@@ -84,7 +84,7 @@ CMakeLists.txt 的语法比较简单，由命令、注释和空格组成，其�
     # 添加 math 子目录
     add_subdirectory(math)
     # 指定生成目标 
-    add_executable(Demo main.cc)
+    add_executable(Demo DIR_SRCS)
     # 添加链接库
     target_link_libraries(Demo MathFunctions)
 
