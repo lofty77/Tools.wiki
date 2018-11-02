@@ -15,6 +15,9 @@ CMakeLists.txt 的语法比较简单，由命令、注释和空格组成，其�
 
 对于上面的 CMakeLists.txt 文件，依次出现了几个命令：
 
-1.cmake_minimum_required：指定运行此配置文件所需的 CMake 的最低版本；  
-2.project：参数值是 Demo1，该命令表示项目的名称是 Demo1 。  
-3.add_executable： 将名为 main.cc 的源文件编译成一个名称为 Demo 的可执行文件。  
+- `cmake_minimum_required`：指定运行此配置文件所需的 CMake 的最低版本；  
+- `project`：参数值是 Demo1，该命令表示项目的名称是 Demo1 。  
+- `add_executable`： 将名为 main.cc 的源文件编译成一个名称为 Demo 的可执行文件。  
+
+### 编译项目
+之后，在当前目录执行 `cmake .`，得到 Makefile 后再使用 `make` 命令编译得到 Demo1 可执行文件。
