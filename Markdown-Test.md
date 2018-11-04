@@ -12,3 +12,8 @@ void func(int a)
 }
 ```
 
+````
+void func(int a)
+{
+}
+````
