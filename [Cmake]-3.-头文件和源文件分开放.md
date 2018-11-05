@@ -14,3 +14,30 @@ liang.liang@ubuntu:~/code/Tools/cmake/Demo3$ tree
 2 directories, 4 files
 ```
 这个时候，CMakeLists.txt 可以改成如下的形式：
+
+```cmake
+# Set the minimum version of CMake that can be used
+# To find the cmake version run
+# $ cmake --version
+cmake_minimum_required(VERSION 3.5)
+
+# Set the project name
+project (Demo3)
+
+# Create a sources variable with a link to all cpp files to compile
+set(SOURCES
+    src/MathFunctions.cc
+    src/main.cc
+)
+
+# Add an executable with the above sources
+add_executable(Demo3 ${SOURCES})
+
+# Set the directories that should be included in the build command for this target
+# when running g++ these will be included as -I/directory/path/
+# PROJECT_SOURCE_DIR : root directory of the project
+target_include_directories(Demo3
+    PRIVATE 
+        ${PROJECT_SOURCE_DIR}/include
+)
+```
