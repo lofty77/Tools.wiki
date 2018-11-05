@@ -101,3 +101,5 @@ liang.liang@ubuntu:~/code/Tools/cmake/Demo3/build$ ./Demo3 3 3
 liang.liang@ubuntu:~/code/Tools/cmake/Demo3/build$ 
 
 ```
+## Note
+如果新增文件（source files in /src，head files in /include），No need to modify CMakeLists.txt
