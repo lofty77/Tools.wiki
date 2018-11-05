@@ -1,6 +1,15 @@
 ## 单个源文件
 对于简单的项目，只需要写几行代码就可以了。例如，假设现在我们的项目中只有一个源文件 main.cc ，该程序的用途是计算一个数的指数幂。  
 本节对应的源代码所在目录[Demo1](https://github.com/lofty77/Tools/tree/master/cmake/Demo1)
+目录结构如下：
+```
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1$ tree
+.
+├── CMakeLists.txt
+└── main.cc
+
+```
+
 ### 编写 CMakeLists.txt
 首先编写 CMakeLists.txt 文件，并保存在与 main.cc 源文件同个目录下:  
   
