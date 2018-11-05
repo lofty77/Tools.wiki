@@ -41,3 +41,7 @@ target_include_directories(Demo3
         ${PROJECT_SOURCE_DIR}/include
 )
 ```
+这里存在两个问题
+1. 目前只src 文件只有两个源文件，如果以后新增了若干个，就得针对`CMakeLists.txt`做修改。
+2. 一般项目名和可执行文件名字保持一致，该项目中，Demo3 出现了三次，我们应该用变量去替换这些重复。
+
