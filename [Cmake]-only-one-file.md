@@ -22,3 +22,40 @@ CMakeLists.txt 的语法比较简单，由命令、注释和空格组成，其�
 
 ### 编译项目
 之后，在当前目录执行 `cmake .`，得到 Makefile 后再使用 `make` 命令编译得到 Demo1 可执行文件。
+```
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1$ ls
+CMakeLists.txt	main.cc
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1$ mkdir build
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1$ cd build/
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1/build$ cmake ..
+-- The C compiler identification is GNU 5.4.0
+-- The CXX compiler identification is GNU 5.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/liang.liang/code/Tools/cmake/Demo1/build
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1/build$ ls
+CMakeCache.txt	CMakeFiles  cmake_install.cmake  Makefile
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1/build$ make
+Scanning dependencies of target Demo
+[ 50%] Building CXX object CMakeFiles/Demo.dir/main.cc.o
+[100%] Linking CXX executable Demo
+[100%] Built target Demo
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1/build$ ls
+CMakeCache.txt	CMakeFiles  cmake_install.cmake  Demo  Makefile
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1/build$ ./Demo 
+Usage: ./Demo base exponent 
+liang.liang@ubuntu:~/code/Tools/cmake/Demo1/build$ ./Demo 3 4
+3 ^ 4 is 81
+```
