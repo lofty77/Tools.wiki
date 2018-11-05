@@ -22,7 +22,8 @@ CMakeLists.txt 的语法比较简单，由命令、注释和空格组成，其�
 
 ### 编译项目
 之后，在当前目录执行 `cmake .`，得到 Makefile 后再使用 `make` 命令编译得到 Demo1 可执行文件。
-```
+
+```console
 liang.liang@ubuntu:~/code/Tools/cmake/Demo1$ ls
 CMakeLists.txt	main.cc
 liang.liang@ubuntu:~/code/Tools/cmake/Demo1$ mkdir build
