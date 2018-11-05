@@ -23,7 +23,7 @@ CMakeLists.txt 的语法比较简单，由命令、注释和空格组成，其�
 ### 编译项目
 之后，在当前目录执行 `cmake .`，得到 Makefile 后再使用 `make` 命令编译得到 Demo1 可执行文件。
 
-## 多个源文件:同一目录，多个源文件
+## 多个源文件，同一目录
 本小节对应的源代码所在目录[Demo2](https://github.com/lofty77/Tools/tree/master/cmake/Demo2)  
 上面的例子只有单个源文件。现在假如把 power 函数单独写进一个名为 MathFunctions.c 的源文件里，使得这个工程变成如下的形式：  
 
