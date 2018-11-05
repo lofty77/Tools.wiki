@@ -1,4 +1,4 @@
-## 多个源文件，同一目录
+## 源文件&头文件，都放在一个目录下
 本小节对应的源代码所在目录[Demo2](https://github.com/lofty77/Tools/tree/master/cmake/Demo2)  
 上面的例子只有单个源文件。现在假如把 power 函数单独写进一个名为 MathFunctions.c 的源文件里，使得这个工程变成如下的形式：  
 ```console
