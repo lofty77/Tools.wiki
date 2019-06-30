@@ -1,3 +1,4 @@
 - [x] cvs 读写和转excel这两部分需要分开（cvs debug，excel release。有些cvs的列不需要展现在excel里）
 - [x] csv.to_excel(self.xlsx_file_name, sheet_name='data',columns=["name"])
 - [ ] 系统学习python 100 days 系列
+- [ ] python 枚举类的应用
