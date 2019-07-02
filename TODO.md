@@ -4,3 +4,5 @@
 - [ ] python 枚举类的应用
 - [X] python timeit 模块学习
 - [ ] python 抽象类学习
+- [ ] python 多线程处理
+- [ ] python 多进程处理
