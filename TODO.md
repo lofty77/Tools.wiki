@@ -2,5 +2,5 @@
 - [x] csv.to_excel(self.xlsx_file_name, sheet_name='data',columns=["name"])
 - [ ] 系统学习python 100 days 系列
 - [ ] python 枚举类的应用
-- [ ] python timeit 模块学习
+- [X] python timeit 模块学习
 - [ ] python 抽象类学习
