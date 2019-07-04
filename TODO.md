@@ -7,3 +7,4 @@
 - [ ] python 多线程处理
 - [ ] python 多进程处理
 - [ ] 大数据分析全栈工程师 https://juejin.im/post/5d04a5bd6fb9a07ec27ba156
+- [ ] python 协程（异步I/O）
