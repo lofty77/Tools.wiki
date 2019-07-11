@@ -10,3 +10,4 @@
 - [ ] python 协程（异步I/O）
 - [ ] sf_test 中加入枚举类
 - [ ] 按照python 惯例文档，修改code stype
+- [ ] python enumerate
