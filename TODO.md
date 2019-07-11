@@ -11,3 +11,4 @@
 - [ ] sf_test 中加入枚举类
 - [ ] 按照python 惯例文档，修改code stype
 - [ ] python enumerate
+- [ ] python zip+dict, zip+list, zip+tuple
