@@ -8,7 +8,7 @@
 - [ ] python 多进程处理
 - [ ] 大数据分析全栈工程师 https://juejin.im/post/5d04a5bd6fb9a07ec27ba156
 - [ ] python 协程（异步I/O）
-- [ ] sf_test 中加入枚举类
+- [X] sf_test 中加入枚举类
 - [ ] 按照python 惯例文档，修改code stype
 - [X] python enumerate
 - [X] python zip+dict, zip+list, zip+tuple
