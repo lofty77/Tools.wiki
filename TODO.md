@@ -13,3 +13,4 @@
 - [X] python enumerate
 - [X] python zip+dict, zip+list, zip+tuple
 - [ ] sf_test 增加区域字段
+- [ ] pycharts 天津地图，热力图
