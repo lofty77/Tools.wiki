@@ -12,3 +12,4 @@
 - [X] 按照python 惯例文档，修改code stype
 - [X] python enumerate
 - [X] python zip+dict, zip+list, zip+tuple
+- [ ] sf_test 增加区域字段
