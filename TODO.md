@@ -12,5 +12,6 @@
 - [X] 按照python 惯例文档，修改code stype
 - [X] python enumerate
 - [X] python zip+dict, zip+list, zip+tuple
+- [X] sf_test 导出文档汉化
 - [ ] sf_test 增加区域字段
 - [ ] pycharts 天津地图，热力图
