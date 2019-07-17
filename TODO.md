@@ -13,6 +13,7 @@
 - [X] python enumerate
 - [X] python zip+dict, zip+list, zip+tuple
 - [X] sf_test 导出文档汉化
+- [ ] python from/import, 包的路径选择
 - [ ] sf_test 增加区域字段
 - [ ] pycharts 天津地图，热力图
 - [ ] pycharts V1.0
