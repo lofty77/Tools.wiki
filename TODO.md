@@ -15,3 +15,5 @@
 - [X] sf_test 导出文档汉化
 - [ ] sf_test 增加区域字段
 - [ ] pycharts 天津地图，热力图
+- [ ] pycharts V1.0
+- [ ] python typing 学习 https://docs.python.org/3.6/library/typing.html
