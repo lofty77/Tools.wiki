@@ -19,4 +19,5 @@
 - [X] pycharts V1.0
 - [ ] python typing 学习 https://docs.python.org/3.6/library/typing.html
 - [ ] Django study
-- [X] install Django
+* - [X] install Django
+* - [X] learn Django design philosophy
