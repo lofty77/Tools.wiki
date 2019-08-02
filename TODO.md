@@ -21,3 +21,4 @@
 - [ ] Django study
 * - [X] install Django
 * - [X] learn Django design philosophy
+- [ ] Selenium robust design
