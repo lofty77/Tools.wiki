@@ -22,3 +22,5 @@
 * - [X] install Django
 * - [X] learn Django design philosophy
 - [ ] Selenium robust design
+* - [ ] 保留时间戳
+* - [ ] 刷新超过指定次数后，自动跳出
