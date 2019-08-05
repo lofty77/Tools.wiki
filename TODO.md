@@ -22,6 +22,6 @@
 * - [X] install Django
 * - [X] learn Django design philosophy
 - [ ] Selenium robust design
-* - [ ] 保留时间戳
-* - [ ] 早于指定的时间戳，有特殊处理（网页的历史原因）
-* - [ ] 刷新超过指定次数后，自动跳出
+* - [X] 保留时间戳
+* - [X] 早于指定的时间戳，有特殊处理（网页的历史原因）
+* - [X] 刷新超过指定次数后，自动跳出
