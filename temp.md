@@ -1,13 +1,9 @@
-```python
-seasons = ['Spring', 'Summer', 'Fall', 'Winter']
-list(enumerate(seasons))
-# [(0, 'Spring'), (1, 'Summer'), (2, 'Fall'), (3, 'Winter')]
+|模式   |可做操作|若文件不存在|是否覆盖|
+|------|---     |---       |---    |
+|r     |只能读   |报错      |-         |
+|r+    |可读可写 |报错      |是        |
+|w     |只能写 	|创建 	   |是        |
+|w+    |可读可写 |创建 	   |是        |
+|a     |只能写 	|创建 	   |否，追加写 |
+|a+    |可读可写 |创建 	   |否，追加写 |
 
-for key,value in enumerate(seasons):
-    print("key:{0},value:{1}".format(key,value))
-
-# key:0,value:Spring
-# key:1,value:Summer
-# key:2,value:Fall
-# key:3,value:Winter
-```
