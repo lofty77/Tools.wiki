@@ -1,42 +1,32 @@
-## 协程
+## 协程-异步IO
 
+### asyncio
+asyncio是Python 3.4版本引入的标准库，直接内置了对异步IO的支持
 ```python
 import time
-def consumer():
-    r = ''
-    while True:
-        n = yield r
-        print('[CONSUMER] Consuming %s...' % n)
-        r = '200 OK'
+import asyncio
 
-def produce(c):
-    next(c)
-    n = 0
-    while n < 5:
-        n = n + 1
-        print('[PRODUCER] Producing %s...' % n)
-        r = c.send(n)
-        print('[PRODUCER] Consumer return: %s' % r)
-    c.close()
+@asyncio.coroutine
+def hello():
+    print('Hello world!')
+    yield from asyncio.sleep(1)
+    print('Hello end!')
+tasks = [hello(), hello()]
 
-if __name__=='__main__':
-    c = consumer()
-    produce(c)
+loop = asyncio.get_event_loop()
+loop.run_until_complete(asyncio.wait(tasks))
+loop.close()
 ```
+两个hello()是由同一个线程并发执行的,返回结果为
 ```log
-[PRODUCER] Producing 1...
-[CONSUMER] Consuming 1...
-[PRODUCER] Consumer return: 1
-[PRODUCER] Producing 2...
-[CONSUMER] Consuming 2...
-[PRODUCER] Consumer return: 2
-[PRODUCER] Producing 3...
-[CONSUMER] Consuming 3...
-[PRODUCER] Consumer return: 3
-[PRODUCER] Producing 4...
-[CONSUMER] Consuming 4...
-[PRODUCER] Consumer return: 4
-[PRODUCER] Producing 5...
-[CONSUMER] Consuming 5...
-[PRODUCER] Consumer return: 5
+# 单线程依次执行print('Hello world!')
+Hello world!
+Hello world!
+# 执行异步操作asyncio.sleep(1)
+暂停1s
+# 单线程依次执行print('Hello end!')
+Hello end!
+Hello end!
 ```
+
+
