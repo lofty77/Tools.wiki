@@ -27,3 +27,8 @@ Python 3.7.4 (default, Aug 13 2019, 20:35:49)
 Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
+### 启动Anaconda Navigator图形化界面
+```linux
+$ conda install -c anaconda anaconda-navigator​
+$ anaconda-navigator
+```
