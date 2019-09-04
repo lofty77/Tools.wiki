@@ -1,32 +1,29 @@
-## 协程-异步IO
-
-### asyncio (Python 3.4)
-asyncio是Python 3.4版本引入的标准库，直接内置了对异步IO的支持
-```python
-import time
-import asyncio
-
-@asyncio.coroutine
-def hello():
-    print('Hello world!')
-    yield from asyncio.sleep(1)
-    print('Hello end!')
-tasks = [hello(), hello()]
-
-loop = asyncio.get_event_loop()
-loop.run_until_complete(asyncio.wait(tasks))
-loop.close()
+## linux 环境下安装
+###  下载
+ - [官网](https://www.anaconda.com/distribution/)
+###  安装
+```bash
+bash Anaconda3-2019.07-Linux-x86_64.sh
 ```
-两个hello()是由同一个线程并发执行的,返回结果为
-```log
-# 单线程依次执行print('Hello world!')
-Hello world!
-Hello world!
-# 执行异步操作asyncio.sleep(1)
-暂停1s
-# 单线程依次执行print('Hello end!')
-Hello end!
-Hello end!
+### 设置环境变量
+打开  ~/.bashrc . 配置参考如下
+```bash
+export JAVA_HOME=/usr/jdk8/jdk1.8.0_181/
+export JRE_HOME=${JAVA_HOME}/jre
+export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
+export SCRAPE=/home/liang.liang/code/lianjia-beike-spider
+export ANACONDA=/home/pyuser/anaconda3
+export PATH=${ANACONDA}/${SCRAPE}/${JAVA_HOME}/bin:$PATH
 ```
-
-
+### 激活环境变量
+```linux
+source ~/.bashrc
+```
+### 验证安装成功
+```linux
+liang.liang@ubuntu:~/Downloads$ python
+Python 3.7.4 (default, Aug 13 2019, 20:35:49) 
+[GCC 7.3.0] :: Anaconda, Inc. on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 
+```
