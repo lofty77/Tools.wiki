@@ -1,15 +1,8 @@
-sublime text
+```python
+import objgraph
 
-### package
-* Predawn
-* Material Theme
-* BracketHightLighter
-* SideBarEnhancements
-* Anaconda
-
-### Tip
-* 分屏：command + option+2
-* 安装：command + shift+P ， install package
-
-### Reference
-- [configuration](https://github.com/CoreyMSchafer/dotfiles/tree/master/settings)
+if __name__ == "__main__":
+    x = [1,2]
+    y = [x,[x],dict(x=x)]
+    objgraph.show_refs([y], filename='/home/liang.liang/code/test/sample-graph.png')
+```
