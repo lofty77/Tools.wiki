@@ -1,8 +1,14 @@
-```python
-import objgraph
+问题
+Sublime 下报错 ：ModuleNotFoundError: No module named 'pymysql
 
-if __name__ == "__main__":
-    x = [1,2]
-    y = [x,[x],dict(x=x)]
-    objgraph.show_refs([y], filename='/home/liang.liang/code/test/sample-graph.png')
-```
+解决：
+import sys
+print(sys.executable)
+print(sys.path)
+
+查看打印信息：
+/usr/local/bin/python3
+['/Users/lc/code/test', '/Library/Frameworks/Python.framework/Versions/3.7/lib/python37.zip', '/Library/Frameworks/Python.framework/Versions/3.7/lib/python3.7', '/Library/Frameworks/Python.framework/Versions/3.7/lib/python3.7/lib-dynload', '/Users/lc/Library/Python/3.7/lib/python/site-packages', '/Library/Frameworks/Python.framework/Versions/3.7/lib/python3.7/site-packages']
+
+说明：
+环境 Python3
