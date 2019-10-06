@@ -43,4 +43,4 @@ Required-by:
 **location 不在sys.path 中**
 
 ## 解决
-cp -r /anaconda3/lib/python3.7/site-packages/pymysql /Users/lc/Library/Python/3.7/lib/python/site-packages/
+cp 　-r 　/anaconda3/lib/python3.7/site-packages/pymysql　　/Users/lc/Library/Python/3.7/lib/python/site-packages/
