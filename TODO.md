@@ -28,3 +28,5 @@
 - [ ] 天津数据分析
 * - [X] 人员分析
 * - [X] 年份分析
+- [ ] python topic
+    * [ ] module sys
