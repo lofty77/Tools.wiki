@@ -30,3 +30,4 @@
 * - [X] 年份分析
 - [ ] python topic
     * [ ] module sys
+- [ ] travis-ci study
