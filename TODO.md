@@ -35,5 +35,6 @@
 - [ ] 学习 pytest 包跑单元测试
 - [ ] 学习 pytest-conv 包跑单元测试覆盖率
 - [ ] 学习 使用codecov 分析测试覆盖率
-- [ ] 学习 travis 和 codecov 徽章（markdown）显示在 github里
-- [ ] python from import 完整用法
+- [X] 学习 travis 和 codecov 徽章（markdown）显示在 github里
+- [X] python from import 完整用法
+- [ ] python-selenium 用法
